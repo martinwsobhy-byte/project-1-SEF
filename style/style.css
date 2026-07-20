@@ -1,0 +1,1535 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    position: relative;
+    /* height: 12000px; */
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* -------------------header------------------------- */
+header{
+    position: fixed;
+    z-index: 200 ;
+    width: 100%;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.header-div-relative{
+    position: relative;
+
+
+}
+.header-icon-home{
+    float:left; 
+    margin-left: 30px;
+    margin-top: 10px;
+
+    font-size: 25px;
+    color:white;
+}
+.header-icon-search{
+    float:left; 
+    margin-left: 45px;
+    margin-top: 15px;
+
+    font-size: 20px;
+    color:black;
+
+    position: absolute;
+
+    display: inline;
+
+}
+/* -------------------- */
+a{
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+}
+
+.header-div-relative ul li a:after {
+    position: absolute;
+    content: "";
+
+    width:0 ;
+    height: 2px;
+    left: 0;
+
+    background-color: red;
+    opacity: 0;
+    
+    top: 20px;
+
+    
+}
+.header-div-relative ul li a:hover::after{
+    opacity: 1;
+
+    width: 100%;
+
+    transition: 1s;
+}
+
+.blog-menu li a:after{
+    position: absolute;
+    content: "";
+
+    width:0 ;
+    height: 2px;
+    left: 0;
+
+    background-color: red;
+    opacity: 0;
+    
+    top: 20px;
+}
+/* --------*/
+
+header input{
+    float:left;
+
+    margin-left: 30px;
+    margin-top: 10px;
+
+    height: 30px;
+    width:250px;
+
+    border: 60px;
+
+    position: absolute;
+    border-radius: 20px;
+
+
+}
+header ul {
+    position: relative;
+    
+    list-style-type: none;
+    color: black;
+    
+    margin-right: 40px;
+    font-weight: bold;
+    float:right;
+}
+
+header ul li{
+
+    margin-right: 20px;
+    margin-top: 15px;
+    text-align: center;
+    float:right;
+
+    color: white;
+
+}
+
+
+.blog{
+    position: relative;
+    list-style: none;
+}
+
+.blog-menu{
+    position: absolute;
+
+    width: 150px;
+
+
+    background-color: #fff;
+    color:  rgb(255, 0, 0);
+    
+    padding: 8px 0;
+    border: 1px solid rgb(255, 0, 0);
+    border-radius: 10px;
+
+    text-align: center;
+
+    margin: auto;
+    top: 100%;
+    margin-bottom: 5px;
+
+    z-index: 30;
+
+    display: none;
+}
+
+.blog-menu li{
+
+    width: 100%;
+
+
+    margin-top: 13px;
+    display: block;
+    text-align: center;  
+    margin: auto;
+
+    padding: 15px 0;
+
+
+
+}
+
+.blog:hover .blog-menu{
+    display: block;
+}
+
+/* ------------------------------------------------------------------------------------------------------------- */
+
+.div-creative-big{
+    width: 100%;
+    height: 100vh;
+
+    background-image: url(../image/Egypt-Flag.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+
+    position: relative
+}
+.div-creative-overflow{
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0,0, 0, 0.7)
+    
+
+}
+
+.div-creative-conted{
+    /* hero image */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    /* --------------- */
+    text-align: center;
+}
+
+.div-creative-conted  h2{
+    text-transform: uppercase;
+    font-size: 65px;
+
+    color: aliceblue;
+}
+
+.div-creative-conted p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #b3b1b1;
+    font-size: 15px;
+    padding: 12px 0px;
+    letter-spacing: 2px;
+}
+
+.div-creative-conted-button1{
+    font-size: 18px;
+    border: 0;
+    border-radius: 15px;
+    text-transform: capitalize;
+    padding: 16px 14px;
+}
+
+.div-creative-conted-button1:hover, .div-creative-conted-button2:hover{
+    opacity: 0.4;
+}
+
+.div-creative-conted-button2{
+    font-size: 18px;
+    border: 0;
+    border-radius: 15px;
+    text-transform: capitalize;
+    padding: 16px 14px;
+    color: #fff;
+    background-color: rgb(172, 24, 16);
+}
+
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+.div-the_history{
+    height: 100vh;
+    
+    text-align: center;
+
+    text-transform: capitalize;
+
+    /* border: 3px solid rgb(255, 0, 0); */
+
+}
+.the_history-h2{
+    text-align: center;
+    
+    font-size: 45px;
+
+    margin-top: 75px;
+}
+
+.the_history-Line{
+    height: 3px;
+    width: 500px;
+
+    background-color: red;
+
+    text-align: center;
+
+    margin: auto;
+
+    margin-top: 20px;
+
+
+}
+/* --------------- */
+
+.the_history-three{
+
+    margin: auto;
+
+    margin-top: 70px;
+
+    width: 80%;
+
+
+
+}
+
+.the_history-three-relative{
+    position: relative;
+}
+
+.the_history-three-div{
+    float: left;
+
+    border: 1px solid rgb(255, 0, 0);
+
+    border-radius: 15px;
+
+    width: 30%;
+
+    position: relative;
+}
+
+.the_history-three-2 {
+
+    margin: 0 5%;
+
+
+}
+
+.the_history-three-div::after{
+    content: "";
+
+    position: absolute;
+
+    width:0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: red;
+
+    opacity: 0;
+
+    border-radius: 15px;
+
+}
+
+.the_history-three-div:hover::after{
+
+    width: 100%;
+    height: 100%;
+
+    opacity: 0.4;
+
+    transition: 1s;
+}
+
+/* --------------- */
+
+.the_history-three-i{
+    font-size: 40px;
+
+    margin-top: 20px;
+
+    opacity: 0.8;
+}
+
+.the_history-three-div:hover .the_history-three-i{
+    opacity: 1;
+    
+}
+
+.the_history-three-i-3{
+    color: gold;
+}
+
+.the_history-three-i-2{
+    color: rgb(48, 45, 45);
+}
+
+/* --------------- */
+
+.the_history-three-div h2{
+    font-size: 30px;
+
+    margin-top: 30px;
+
+    /* color: red; */
+
+}
+
+.the_history-three-div:hover .the_history-three-h2{
+    color: gold;
+
+} 
+
+/* --------------- */
+
+
+.the_history-three-div p{
+    font-size: 17px;
+
+    margin-top: 30px;
+
+    color: gray;
+}
+
+
+.the_history-three-div:hover .the_history-three-p{
+    color:black
+
+} 
+
+/* --------------- */
+
+
+.the_history-three-div a{
+    font-size: 20px;
+
+    text-decoration: none;
+
+    padding-top: 25px;
+    padding-bottom: 30px;
+
+    display: block;
+
+    color: red;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+.Top_scorers-div{
+
+    height: 100vh;
+    
+    text-align: center;
+
+    text-transform: capitalize;
+
+    border: 3px solid #f6cfcf;
+
+    background-color: #f6cfcf;
+}
+
+.Top_scorers-div-h2{
+
+    text-align: center;
+    
+    font-size: 45px;
+
+    margin-top: 75px;
+}
+.Top_scorers-div-p{   
+    height: 3px;
+    width: 300px;
+
+    background-color: red;
+
+    text-align: center;
+
+    margin: auto;
+
+    margin-top: 20px;
+}
+/* ------------------------------------------------- */
+
+.Top_scorers-div-six{
+    width: 80%;
+
+
+    margin: auto;
+
+}
+
+.Top_scorers-div-six-div{
+    width: 30%;
+
+    height: 250px;
+
+    float: left;
+
+    margin-top: 3%;
+
+    position: relative;
+}
+
+.Top_scorers-div-six-div-2{
+    margin:  3%  5%;
+    margin-bottom: 0;
+}
+
+.Top_scorers-div-six-div img{
+    width: 100%;
+    height: 250px;
+
+    top: 0;
+    left: 0;
+
+    position: absolute;
+}
+
+.Top_scorers-div-six-div-hover{
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    z-index: 2;
+
+    visibility: hidden;
+}
+
+
+.Top_scorers-div-six-div-hover h2{
+    font-size: 35px;
+
+    margin-top: 100px;
+
+    color: red;
+}
+
+.Top_scorers-div-six-div-hover p{
+    font-size: 25px;
+
+    margin-top: 15px;
+    margin-bottom: 10px;
+
+    color: gold;
+}
+
+.Top_scorers-div-six-div-hover a{
+
+    border: 1px solid #fff;
+    background-color: #fff;
+
+    font-size: 35px;
+
+    border-radius: 10px;
+
+    padding: 0 8px;
+}
+
+.Top_scorers-div-six-div-hover a i{
+    text-align: center;
+    color: rgb(131, 131, 133);
+    font-size: 30px;
+}
+
+.Top_scorers-div-six-div:hover .Top_scorers-div-six-div-hover{
+    visibility: visible;
+}
+
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+.pharaohs_by_numvbers{
+    width: 100%;
+    height: 100vh;
+
+    /* border: 2px solid rgb(255, 0, 0); */
+}
+
+.pharaohs_by_numvbers-h2{
+    text-align: center;
+    
+    font-size: 45px;
+
+    margin-top: 75px;
+}
+
+
+.pharaohs_by_numvbers-p{
+    height: 3px;
+    width: 200px;
+
+    background-color: red;
+
+    text-align: center;
+
+    margin: auto;
+
+    margin-top: 20px;
+}
+
+/* ------------------------------------------------- */
+.pharaohs_by_numvbers-six{
+    width: 90%;
+
+    margin: auto;
+
+    margin-top: 30px ;
+}
+
+.pharaohs_by_numvbers-six-divs{
+
+    width: 30%;
+    height: 275px;;
+
+
+    float: left;
+
+    margin-top: 3%;
+
+    border-radius: 20px;
+
+    border: 2px solid red;
+
+    padding: 20px;
+
+    position: relative;
+
+}
+
+
+.pharaohs_by_numvbers-six-divs-2{
+    margin: 3% 5%;
+    margin-bottom: 0;
+}
+/* ----------------------- */
+
+.pharaohs_by_numvbers-six-divs-conted a{
+    /* position: absolute; */
+    left: 10px;
+    top: 5px; 
+    text-decoration: none;
+    float: left;
+
+    margin-right: 15px;
+} 
+
+.pharaohs_by_numvbers-six-divs-conted i{
+    font-size: 50px;
+
+    color: gold;
+}
+
+.pharaohs_by_numvbers-six-divs-conted{
+    overflow: hidden;
+    display: inline;
+
+}
+
+.pharaohs_by_numvbers-six-divs-conted h2{
+    font-size: 40px;
+
+    font-weight: bold;
+
+    margin-top: 5px;
+
+    margin-left: 80px;
+}
+
+.pharaohs_by_numvbers-six-divs-conted p{
+
+    margin-top: 15px;
+    font-size: 18px;
+
+    line-height: 1.4;
+    
+    color: rgba(0, 0, 0, 0.7);
+
+    margin-left: 80px;
+}
+
+/* -------------- */
+.pharaohs_by_numvbers-six-divs:hover .pharaohs_by_numvbers-six-divs-conted p{
+    color: black;
+}
+
+.pharaohs_by_numvbers-six-divs:hover .pharaohs_by_numvbers-six-divs-conted h2{
+    color: red
+}
+
+.pharaohs_by_numvbers-six-divs::after{
+    content:"";
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: red;
+
+    border-radius: 20px;
+    opacity: 0;
+}
+
+.pharaohs_by_numvbers-six-divs:hover::after{
+
+    width: 100%;
+    height: 100%;
+    opacity:0.4;
+    transition: 1s;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+.Who_is_Hossam_Hassand-div{
+    width: 100%;
+
+    height: 100vh;
+
+    /* border: 2px solid red; */
+}
+.Who_is_Hossam_Hassand-div-conted{
+    width: 55%;
+    /* height: 100%; */
+
+    /* background-color: blue; */
+
+    float: left;
+}
+
+.Who_is_Hossam_Hassand-div-conted h2{
+    margin-left: 15%;
+    
+    font-size: 50px;
+
+    margin-top: 75px;
+}
+
+.Who_is_Hossam_Hassand-div-conted-p{
+    font-size: 23px;
+
+    margin-left: 15%;
+
+    margin-top: 60px;
+
+    color: rgba(255, 0, 0, 0.8);
+}
+
+.Who_is_Hossam_Hassand-div-conted-line{
+
+    height: 3px;
+    width: 300px;
+
+    background-color: red;
+
+    margin-left: 15%;
+
+    margin-top: 20px;
+}
+
+
+
+.Who_is_Hossam_Hassand-div-conted ul{
+    margin-left: 15%;
+    list-style: none;
+
+    margin-top: 60px;
+}
+
+.Who_is_Hossam_Hassand-div-conted ul li{
+    margin-top: 60px;
+
+    font-size: 20px;
+}
+
+
+.Who_is_Hossam_Hassand-div-conted ul li i{
+    color: red;
+
+    font-size: 25px;
+}
+/* ----------------------------------- */
+
+.Who_is_Hossam_Hassand-div-image{
+    width: 45%;
+    height: 100%;
+    float: left;
+
+    
+
+}
+.Who_is_Hossam_Hassand-div-image img{
+    width: 70%;
+    height: 70%;
+
+    margin: 15%;
+    margin-bottom: 0;
+
+    /* display: block; */
+}
+
+.Who_is_Hossam_Hassand-div-image p{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+
+    text-align: center;
+    
+    background-color: rgba(255, 0, 0,0.7);
+    
+    margin-top: 20px;
+
+    float: left;
+
+    margin-left: 20px;
+
+}
+
+.Who_is_Hossam_Hassand-div-image p:hover{
+    background-color: rgba(255, 0, 0,1);
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+.mohamed_salah_egypt-div{
+    width: 100%;
+
+    height: 60vh;
+    border: 2px solid rgba(0, 0, 0, 0);
+
+    background-image: url(../image/GettyImages-2284537455-1.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.mohamed_salah_egypt-div-4{
+    /* background-color: red; */
+    width: 80%;
+
+    /* height: 200px; */
+
+    margin: auto;
+    margin-top: 25vh;
+}
+
+.mohamed_salah_egypt-div-4-conted{
+    float: left;
+    margin: auto;
+
+    text-align: center;
+
+    width: 25%;
+
+
+}
+
+.mohamed_salah_egypt-div-4-conted i {
+    font-size: 50px;
+    color: gold;
+
+
+}
+.mohamed_salah_egypt-div-4-conted h3{
+    margin-top: 25px;
+
+    font-size: 35px;
+
+    color: #fff;
+}
+
+.mohamed_salah_egypt-div-4-conted p{
+    font-size: 30px;
+    margin-top: 10px;
+
+    color: #fff;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+.The_most_expensive_three_players-div{
+    width: 100%;
+    height: 100vh;
+
+    /* border: 2px solid red; */
+}
+
+.The_most_expensive_three_players-div-h2{
+    text-align: center;
+
+    font-size: 45px;
+
+    margin-top: 95px;
+}
+
+.The_most_expensive_three_players-div-line{
+    height: 3px;
+    width: 300px;
+
+    background-color: red;
+
+    text-align: center;
+
+    margin: auto;
+
+    margin-top: 20px;
+}
+
+/* ----------------------------------- */
+
+.The_most_expensive_three_players-div-dad{
+    width: 80%;
+
+    margin: auto;
+/* 
+    background-color: black;
+
+    height: 300px; */
+
+    margin-top:  50px; ;
+}
+
+.The_most_expensive_three_players-div-son{
+    width: 30%;
+
+    border-radius: 15px;
+
+    float: left;
+
+    text-align: center;
+    border: 2px solid red;
+
+    position: relative;
+}
+
+.The_most_expensive_three_players-div-son::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: red;
+    opacity: 0;
+
+    border-radius: 15px;
+
+    z-index: 1;
+}
+
+.The_most_expensive_three_players-div-son:hover::after{
+    width: 100%;
+    height: 100%;
+
+    opacity: 0.15;
+
+    transition: 0.5s;
+    z-index: -1;
+}
+.The_most_expensive_three_players-div-son:hover .The_most_expensive_three_players-div-son-circle{
+    border: 2px solid rgba(255, 0, 0,1);
+}
+
+.The_most_expensive_three_players-div-son-2{
+    margin: 0 5%;
+}
+
+.The_most_expensive_three_players-div-son-h3{
+    font-size: 25px;
+
+    font-weight: bold;
+    text-transform: uppercase;
+
+    margin-top: 50px;
+}
+
+.The_most_expensive_three_players-div-son:hover .The_most_expensive_three_players-div-son-h3{
+    color: gold;
+}
+.The_most_expensive_three_players-div-son-circle{
+    width: 125px;
+    height: 125px;
+
+    border-radius: 50%;
+
+    border: 2px solid rgba(255, 0, 0,0.5);
+
+    margin: auto;
+
+    margin-top: 35px;
+}
+
+
+.The_most_expensive_three_players-div-son-circle h2{
+    font-size: 40px;
+    margin-top: 25px;
+}
+
+.The_most_expensive_three_players-div-son-circle-p{
+    font-size: 20px;
+}
+.The_most_expensive_three_players-div-son-p p{
+    font-size: 20px;
+    margin-top: 20px;
+
+    font-weight: bold;
+
+}
+
+
+.The_most_expensive_three_players-div-son button{
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+    width: 250px;
+    height: 35px;
+
+    border: 2px solid red ;
+    border-radius: 10px;
+    background-color: #fff;
+
+    font-size: 23px;
+
+    text-transform: capitalize;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+.Emam_Ashour_or_Haissem_Hassand-div{
+
+    width: 100%;
+    height: 60vh;
+
+    background-image: url(../image/GettyImages-200478089-001-06db86e7b540494a807a46af6c6c7f11.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+
+    /* border: 2px solid red ; */
+}
+
+.Emam_Ashour_or_Haissem_Hassand-div-son{
+
+    width: 40%;
+
+    float: left;
+
+    margin-left: 7.5%;
+
+    margin-top: 18vh ;
+}
+
+.Haissem_Hassand-div{
+    margin-left: 5%;
+}
+
+.Emam_Ashour_or_Haissem_Hassand-div-son-image{
+    width: 190px;
+    height: 190px;
+
+    border-radius:  50%; 
+
+    margin-left: 100px;
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    float: left;
+}
+
+.Emam_Ashour-div-img{
+    background-image: url(../image/Screenshot-2026-06-15-124628.png);
+}
+
+.Haissem_Hassand-div-img{
+    background-image: url(../image/a5d8090bda561583ded86e5c3c88a510.webp);
+}
+
+.Emam_Ashour_or_Haissem_Hassand-div-son-conted{
+    float: left;
+    /* text-align: center; */
+}
+.Emam_Ashour_or_Haissem_Hassand-div-son-conted h2{
+    color: red;
+    font-size: 40px;
+
+    margin-left: 25px;
+    margin-top: 45px;
+    font-weight: bold;
+}
+
+.Emam_Ashour_or_Haissem_Hassand-div-son-conted h3{
+
+    color: gold;
+    font-size: 30px;
+    margin-left: 25px ;
+
+}
+
+.Emam_Ashour_or_Haissem_Hassand-div-son p{
+    margin-top: 200px;
+    font-size: 23px;
+
+    margin-left: 110px;
+
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+.midfield-div{
+    width: 100%;
+    height: 100vh;
+
+    border: 2px solid red;
+}
+
+.midfield-div h2{
+    text-align: center;
+    
+    font-size: 45px;
+
+    margin-top: 75px;
+}
+
+.midfield-div p{
+    height: 3px;
+    width: 250px;
+
+    background-color: red;
+
+    text-align: center;
+
+    margin: auto;
+
+    margin-top: 20px;
+}
+
+.midfield-div-dad{
+    width: 80%;
+
+    /* height: 300px;
+
+    background-color: red; */
+
+    margin: auto;
+    margin-top: 45px;
+}
+/* ---------------------------------------------------- */
+
+.midfield-div-son{
+    width: 30%;
+
+    height: 700px;
+
+    background-color: rgb(183, 183, 182);
+
+    float: left;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+.midfield-div-son-2{
+    margin: 0 5%;
+}
+
+.midfield-div-son-image{
+    width: 80%;
+
+    height: 50vh;
+
+    background-color: black;
+
+    margin: auto;
+
+    margin-top: 25px;
+
+    position: relative;
+}
+.midfield-div-son-image img{
+    text-align: center;
+
+    width: 100%;
+    height: 100%;
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    /* z-index: -1; */
+
+}
+
+.midfield-div-son h3{
+    margin-top: 25px;
+
+    font-size: 38px;
+}
+
+.midfield-div-son:hover  h3{
+    color: red;
+}
+
+.midfield-div-son span{
+    margin-top: 35px;
+
+    font-size: 30px;
+
+    display: block;
+}
+
+.midfield-div-son:hover span {
+    color: rgb(183, 156, 0);
+}
+.midfield-div-son-image-i{
+    position: absolute;
+
+    width: auto;
+    height: auto;
+
+
+    right: 0px;
+    top: 0px;
+
+    text-align: right;
+    z-index: 10;
+
+    background-color: rgb(32, 32, 114);
+
+    visibility: hidden;
+}
+
+.midfield-div-son-image-i a {
+    display: block;
+
+    font-size: 35px;
+
+    color:white;
+
+    margin-top: 3% ;
+
+
+    text-align: center;
+
+}
+
+.midfield-div-son-image-i a i{
+    text-align: center;
+
+    margin: 7px;
+
+}
+
+.midfield-div-son:hover  .midfield-div-son-image-i{
+    visibility: visible;
+}
+
+.midfield-div-son-image-hover{
+    background-color: black;
+
+    width: 100%;
+    height: 100%;
+
+    opacity: 1;
+    /* z-index: 100 ; */
+}
+
+.midfield-div-son:hover .midfield-div-son-image-hover{
+    opacity: 0.6;
+
+}
+
+.midfield-div-son::after{
+    content: "";
+    position: absolute ;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: red;
+
+    opacity: 0;
+}
+
+.midfield-div-son:hover::after{
+    width: 100%;
+    height: 100%;
+
+    opacity: 0.4;
+
+    transition: 1s;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+.Defenders_and_goalkeepers-div{
+    width: 100%;
+    height: 100vh;
+
+    border: 2px solid red;
+}
+
+.Defenders_and_goalkeepers-div h2{
+    text-align: center;
+    
+    font-size: 45px;
+
+    margin-top: 75px;
+}
+
+.Defenders_and_goalkeepers-div p {
+    height: 3px;
+    width: 300px;
+
+    background-color: red;
+
+    text-align: center;
+
+    margin: auto;
+
+    margin-top: 20px;
+}
+
+.Defenders_and_goalkeepers-div-dad{
+    width: 80%;
+
+    margin: auto;
+
+    margin-top: 50px ;
+}
+
+.Defenders_and_goalkeepers-div-son{
+    width: 30%;
+
+    border: 2px solid red;
+
+    height: 70vh;
+
+    float: left;
+    
+    text-align: center;
+
+    border-radius: 25px;
+
+    position: relative;
+}
+
+.Defenders_and_goalkeepers-div-son-2{
+    margin: 0 5%;
+}
+
+.Defenders_and_goalkeepers-div-son-image{
+    /* border: 2px solid red; */
+
+    width: 80%;
+
+    height: 38vh;
+
+    margin: auto;
+
+    margin-top: 25px ;
+}
+
+.Defenders_and_goalkeepers-div-son-image img{
+    width: 100%;
+    height: 100%;
+
+    border-radius: 15px;
+}
+
+.Defenders_and_goalkeepers-div-son-i{
+    margin: auto;
+    margin-top: 25px;
+
+
+    /* background-color: black; */
+    
+}
+
+.Defenders_and_goalkeepers-div-son-i i{
+    color: blue ;
+
+    font-size: 30px;
+}
+
+.Defenders_and_goalkeepers-div-son-i span{
+    font-size: 23px;
+}
+
+.Defenders_and_goalkeepers-div-son h3{
+    font-size: 27px;
+
+    margin-top: 25px;
+}
+.Defenders_and_goalkeepers-div-son:hover h3{
+    color: gold;
+}
+.Defenders_and_goalkeepers-div-son-span{
+    font-size: 18px;
+
+    margin-top: 15px;
+
+    display: block;
+
+}
+
+.Defenders_and_goalkeepers-div-son:hover .Defenders_and_goalkeepers-div-son-span{
+    color: red;
+}
+
+.read_more{
+    font-size: 21px;
+
+    color: red;
+
+    margin-top: 25px;
+
+    display: block;
+}
+
+.Defenders_and_goalkeepers-div-son::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: black;
+
+    opacity: 0;
+
+    border-radius: 25px;
+
+    z-index: -1;
+}
+
+.Defenders_and_goalkeepers-div-son:hover::after{
+    opacity: 0.3;
+
+    transition: 1.25s;
+
+    width: 100%;
+    height: 100%;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+.marten_waled-div{
+    width: 100%;
+    height: 57vh;
+
+    text-align: center;
+
+    background-color: rgba(118, 42, 42, 0.5);
+
+    position: relative;
+}
+
+.marten_waled-div-image{
+    width: 20%;
+
+    height: 37vh;
+
+    text-align: center;
+
+    margin: auto;
+
+}
+
+.marten_waled-div-image img{
+    width: 100%;
+    height: 100%;
+
+    border-radius: 25px;
+
+    margin-top: 25px;
+
+}
+
+.marten_waled-div-i{
+    margin-top: 45px;
+    
+}
+
+.marten_waled-div-i i{
+    color: white;
+
+    background-color: rgb(63, 0, 0);
+
+    /* padding: 35px; */
+
+    text-align: center;
+
+    font-size: 45px;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+    /* font-size: 30px; */
+    padding-top: 28px;
+    /* position: relative; */
+}
+
+
+.marten_waled-div-i i:hover {
+    background-color: red;
+}
+.marten_waled-div-link{
+    width: 100px;
+    height: 100px;
+
+    position: absolute;
+
+    right: 10px;
+    bottom: 10px;
+
+    border-radius: 50%;
+}
+
+.marten_waled-div-link img{
+    width: 100%;
+    height: 100%;
+}
+
+.marten_waled-div p{
+    font-size: 22px;
+    margin-top: 20px;
+}
+.marten_waled-div-link:hover{
+    background-color: gold;
+}
